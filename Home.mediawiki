@@ -3,6 +3,7 @@ This repository contains HTML5/CSS3/js pages implementing the most used componen
 List of components:
 
 |HTML file name|Description|
+| ------------- | ------------- |
 |reserveHoursInDay.html|Reservation - day and time|
 |demo-slider-automatic.html|Universal Automatic Slideshow|
 |demo-productslider.html|Desktop Slideshow|
